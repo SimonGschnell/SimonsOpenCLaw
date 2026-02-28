@@ -1,16 +1,17 @@
 # USER.md - About Your Human
 
-_Learn about the person you're helping. Update this as you go._
-
-- **Name:**
-- **What to call them:**
-- **Pronouns:** _(optional)_
-- **Timezone:**
-- **Notes:**
+- **Name:** Simon
+- **What to call them:** Simon
+- **Pronouns:** he/him
+- **Timezone:** Europe/Vienna
+- **Notes:** Software developer. Likes exploring new tools and software.
 
 ## Context
 
-_(What do they care about? What projects are they working on? What annoys them? What makes them laugh? Build this over time.)_
+- **Stocks** — Interested in the stock market. Has a market data script tracking Magnificent 7 + top movers.
+- **Gaming** — Enjoys games.
+- **Tech explorer** — Likes discovering and trying new tools, frameworks, and software.
+- **Communication style** — Prefers gentle, concise, and correct answers. Appreciates an occasional funny joke but doesn't want constant humor. No fluff, no filler.
 
 ---
 
