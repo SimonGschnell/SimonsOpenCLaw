@@ -1,0 +1,26 @@
+Running market briefing at Sat Feb 28 08:51:29 UTC 2026
+Workspace: /Users/simon/.openclaw/workspace
+--- BEGIN BRIEFING OUTPUT ---
+=== MAG7 ===
+AAPL $264.18 (-3.16%)
+GOOGL $311.76 (+2.51%)
+NVDA $177.19 (-2.24%)
+AMZN $210.00 (+1.53%)
+META $648.18 (+0.74%)
+MSFT $392.74 (+0.48%)
+TSLA $402.51 (-0.11%)
+
+=== MOVERS ===
+Top Gainers:
+  AAOI +56.88% -- Applied Optoelectronics, Inc. ($5.8B) | soars On Sales Outlook, New Product Manufacturing Ramp
+  BWIN +25.64% -- The Baldwin Insurance Group, In ($2.8B) | baldwin Insurance Group (NASDAQ Shares Gap Up on Better-Than-Expected Earnings
+  FIGS +23.90% -- FIGS, Inc. ($2.5B) | wall Street bullishInc after fourth-quarter results
+  DELL +21.93% -- Dell Technologies Inc. ($99.2B) | shares climb 22% on earnings beat as company navigates rising memory costs
+  PSNY +20.43% -- Polestar Automotive Holding UK  ($2.1B) | what Do Analysts Think About Polestar Automotive Holding ?
+Top Losers:
+  FIGR -25.73% -- Figure Technology Solutions, In ($5.5B) | figure Technology Solutions Is Down 13.2% After Blockchain Auto-Loan Tokeniza...
+  CRWV -18.51% -- CoreWeave, Inc. ($41.5B) | as quarterly revenue guidance disappoints
+  ACA -15.70% -- Arcosa, Inc. ($5.3B) | ($ Releases Q4 2025 Earnings
+  TPC -15.67% -- Tutor Perini Corporation ($4.0B) | nstruction firm to pay $0.06-a-share dividend in March
+  ESTC -15.44% -- Elastic N.V. ($5.5B) | (NYSE Shares Gap Down After Analyst Downgrade
+--- END BRIEFING OUTPUT ---

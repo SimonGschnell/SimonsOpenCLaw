@@ -1,7 +1,5 @@
 {
-  "version": 1,
-  "registry": "local",
-  "slug": "netflix-top10",
-  "installedVersion": "1.0.0",
-  "installedAt": 1740654000000
+  "id": "netflix-top10",
+  "name": "netflix-top10",
+  "type": "local"
 }

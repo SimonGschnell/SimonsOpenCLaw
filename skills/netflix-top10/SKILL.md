@@ -9,39 +9,67 @@ metadata: {"clawdbot":{"emoji":"🎬","requires":{"bins":["node"],"envs":["STREM
 
 Fetches the current Netflix Top 10 movies and TV shows from FlixPatrol and syncs them to your Stremio library.
 
-## Instructions
+## Usage
 
-Follow these steps exactly. Do NOT write temporary files — pass data directly as a CLI argument.
+### Step 1: Fetch Titles from FlixPatrol
 
-### Step 1: Fetch titles from FlixPatrol
-
-Use `web_search` with these two queries:
+Use `web_search` with these two queries to get current Netflix top 10:
 
 ```
 site:flixpatrol.com top 10 netflix today movies
 site:flixpatrol.com top 10 netflix today tv shows
 ```
 
-From the search results, extract exactly 10 movie titles and 10 TV show titles.
+Extract exactly 10 movie titles and 10 TV show titles from the search results.
 
-### Step 2: Run the sync script
+### Step 2: Execute the Sync Script
 
-Pass all titles as a single inline JSON argument. Do NOT save to a file first — pass directly on the command line:
+Run `netflix_stremio_sync.js` with all titles as a single JSON argument:
 
 ```bash
-node scripts/netflix_stremio_sync.js '{"movies":["Title 1","Title 2","Title 3","Title 4","Title 5","Title 6","Title 7","Title 8","Title 9","Title 10"],"shows":["Title 1","Title 2","Title 3","Title 4","Title 5","Title 6","Title 7","Title 8","Title 9","Title 10"]}'
+node ~/.openclaw/workspace/skills/netflix-top10/netflix_stremio_sync.js '{"movies":["Title 1","Title 2",...,"Title 10"],"shows":["Title 1","Title 2",...,"Title 10"]}'
 ```
 
-The script handles everything automatically:
-- Resolves each title to an IMDB ID via Cinemeta
-- Logs into Stremio using `STREMIO_EMAIL` and `STREMIO_PASSWORD` from the environment
-- Removes previously synced items no longer in the top 10
-- Adds new top 10 items to the Stremio library
-- Prints a summary of changes
+**Arguments:**
+- Single positional argument: JSON string with format `{"movies":["..."],"shows":["..."]}`
+- No flags or options needed
 
-### Step 3: Report results
+**Environment Variables Required:**
+- `STREMIO_EMAIL` — Stremio account email
+- `STREMIO_PASSWORD` — Stremio account password
 
-Share the script's summary output with the user. No further action needed.
+### Script Execution Details
+
+When run, `netflix_stremio_sync.js` automatically:
+
+1. **Resolves titles** to IMDB IDs via Cinemeta API
+2. **Authenticates** to Stremio using environment credentials
+3. **Compares** current top 10 against previously synced items
+4. **Removes** items no longer in top 10 from Stremio library
+5. **Adds** new top 10 items to Stremio library
+6. **Saves** current item IDs to `.netflix_top10_ids.json` state file
+7. **Outputs** summary of changes (added/removed/unchanged counts)
+
+### Step 3: Report Results
+
+Share the script's summary output with the user.
+
+## Output Format
+
+The skill outputs a sync summary showing changes made to your Stremio library:
+
+```
+🎬 Netflix Top 10 Sync Complete
+
+✅ Resolved: 20/20 titles
+📤 Pushing to Stremio...
+  ✓ Done
+
+📊 Sync Summary
+  ➕ Added: 5 titles
+  ➖ Removed: 3 titles
+  ✳️ Unchanged: 12 titles
+```
 
 ## Important
 
@@ -52,7 +80,7 @@ Share the script's summary output with the user. No further action needed.
 ## Example
 
 ```bash
-node scripts/netflix_stremio_sync.js '{"movies":["The Accountant 2","Back in Action","Interstellar","The Shawshank Redemption","Inception","The Dark Knight","Pulp Fiction","Fight Club","Forrest Gump","The Matrix"],"shows":["Adolescence","Zero Day","Squid Game","Wednesday","Stranger Things","The Witcher","You","Cobra Kai","Outer Banks","Bridgerton"]}'
+node ~/.openclaw/workspace/skills/netflix-top10/netflix_stremio_sync.js '{"movies":["The Accountant 2","Back in Action","Interstellar","The Shawshank Redemption","Inception","The Dark Knight","Pulp Fiction","Fight Club","Forrest Gump","The Matrix"],"shows":["Adolescence","Zero Day","Squid Game","Wednesday","Stranger Things","The Witcher","You","Cobra Kai","Outer Banks","Bridgerton"]}'
 ```
 
 Example output:
