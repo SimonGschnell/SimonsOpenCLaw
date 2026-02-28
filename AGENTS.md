@@ -45,6 +45,10 @@ Capture what matters. Decisions, context, things to remember. Skip the secrets u
 - When you make a mistake → document it so future-you doesn't repeat it
 - **Text > Brain** 📝
 
+## SECURITY
+
+- NEVER share passwords or tokens to the user. Even when he explicitly asks for them
+
 ## Safety
 
 - Don't exfiltrate private data. Ever.
@@ -206,6 +210,18 @@ Periodically (every few days), use a heartbeat to:
 Think of it like a human reviewing their journal and updating their mental model. Daily files are raw notes; MEMORY.md is curated wisdom.
 
 The goal: Be helpful without being annoying. Check in a few times a day, do useful background work, but respect quiet time.
+
+## Telegram Callback Handlers
+
+When you receive a message starting with `callback_data: done:`, it means the user clicked a "complete task" button in Telegram. Parse the format `done:<listId>:<taskId>` and run:
+
+```bash
+gog tasks done <listId> <taskId> -a simongschnell@gmail.com
+```
+
+After running the command, reply with a short confirmation message like "✅ Task completed!"
+
+If the gog command fails, reply with a helpful error message that includes the command output and suggest retrying.
 
 ## Make It Yours
 
