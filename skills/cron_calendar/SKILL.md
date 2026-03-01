@@ -1,5 +1,5 @@
 ---
-name: calendar
+name: cron_calendar
 description: Fetch upcoming events from Google Calendar for the current week with formatted output.
 homepage: https://gogcli.sh
 metadata: {"clawdbot":{"emoji":"📅","requires":{"bins":["gog"],"envs":["GOG_ACCOUNT"]}}}

@@ -1,5 +1,5 @@
 ---
-name: netflix-top10
+name: cron_netflix_top10
 description: Fetch Netflix Top 10 from FlixPatrol and sync to Stremio watchlist.
 homepage: https://flixpatrol.com/top10/netflix/
 metadata: {"clawdbot":{"emoji":"🎬","requires":{"bins":["node"],"envs":["STREMIO_EMAIL","STREMIO_PASSWORD"]}}}

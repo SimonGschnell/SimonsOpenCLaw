@@ -1,5 +1,5 @@
 ---
-name: stockUpdates
+name: cron_stock
 description: Fetch morning stock market briefing with news, Magnificent 7 data, and top movers (gainers/losers).
 homepage: https://openclaw.ai
 metadata: {"clawdbot":{"emoji":"📊","requires":{"bins":["python3","curl"]}}}

@@ -117,9 +117,19 @@ Reactions are lightweight social signals. Humans use them constantly — they sa
 
 **Don't overdo it:** One reaction per message max. Pick the one that fits best.
 
-## Tools
+## Tools & Skills
 
 Skills provide your tools. When you need one, check its `SKILL.md`. Keep local notes (camera names, SSH details, voice preferences) in `TOOLS.md`.
+
+### Cron Job Skills
+Skills that are tied to scheduled cron jobs follow a naming convention: `cron_<skill_name>`.
+
+**Key pattern:** When you update a `cron_*` skill, the associated cron job may also need updates:
+- Env vars or requirements change → update cron job metadata
+- Output format changes → cron job message or behavior may need adjustment
+- Execution timeout needs updating → use `openclaw cron edit` to adjust
+
+Always check if a corresponding cron job exists before and after modifying a `cron_*` skill.
 
 **🎭 Voice Storytelling:** If you have `sag` (ElevenLabs TTS), use voice for stories, movie summaries, and "storytime" moments! Way more engaging than walls of text. Surprise people with funny voices.
 

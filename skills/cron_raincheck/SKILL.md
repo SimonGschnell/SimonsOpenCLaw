@@ -1,5 +1,5 @@
 ---
-name: RainCheck
+name: cron_raincheck
 description: Fetch current weather and 3-day forecast for Vienna, Austria with emoji formatting.
 homepage: https://openclaw.ai
 metadata: {"clawdbot":{"emoji":"🌤️","requires":{"bins":["python3","curl"]}}}

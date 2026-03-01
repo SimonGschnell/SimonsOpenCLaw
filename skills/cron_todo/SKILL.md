@@ -1,5 +1,5 @@
 ---
-name: todoUpdates
+name: cron_todo
 description: Fetch open tasks from Google Tasks lists and format with emoji indicators and task completion buttons.
 homepage: https://openclaw.ai
 metadata: {"clawdbot":{"emoji":"📋","requires":{"bins":["gog"],"envs":["GOG_ACCOUNT","GOG_KEYRING_PASSWORD"]}}}
