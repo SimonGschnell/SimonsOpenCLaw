@@ -226,7 +226,7 @@ The goal: Be helpful without being annoying. Check in a few times a day, do usef
 When you receive a message starting with `callback_data: done:`, it means the user clicked a "complete task" button in Telegram. Parse the format `done:<listId>:<taskId>` and run:
 
 ```bash
-gog tasks done <listId> <taskId> -a simongschnell@gmail.com
+gog tasks done <listId> <taskId> -a you@example.com
 ```
 
 After running the command, reply with a short confirmation message like "✅ Task completed!"

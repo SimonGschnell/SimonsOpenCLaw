@@ -105,7 +105,7 @@ Run the [SKILL_NAME] skill. Get its output and send it directly to Telegram chat
 When you receive a message starting with `callback_data: done:`, it means the user clicked a "complete task" button in Telegram. Parse the format `done:<listId>:<taskId>` and run:
 
 ```bash
-gog tasks done <listId> <taskId> -a simongschnell@gmail.com
+gog tasks done <listId> <taskId> -a you@example.com
 ```
 
 After running the command, reply with a short confirmation message to the user in the same chat, for example:

@@ -1,8 +1,8 @@
 #!/bin/bash
 set -euo pipefail
 
-# Default to GOG_ACCOUNT if set, otherwise use simongschnell@gmail.com
-ACCOUNT="${GOG_ACCOUNT:-simongschnell@gmail.com}"
+# Default to GOG_ACCOUNT if set, otherwise use you@example.com
+ACCOUNT="${GOG_ACCOUNT:-you@example.com}"
 
 # Fetch calendar events for the next 7 days in JSON format
 EVENTS=$(gog calendar events --days 7 --json 2>/dev/null || echo "[]")

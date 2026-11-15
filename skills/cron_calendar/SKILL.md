@@ -36,7 +36,7 @@ When invoked, the skill executes the following:
 ## Output Format
 
 ```
-📅 Calendar update for simongschnell@gmail.com
+📅 Calendar update for you@example.com
 Feb 23 - Mar 2
 
 - Monday Feb 23 - 10:00 - Team meeting

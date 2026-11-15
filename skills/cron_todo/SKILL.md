@@ -56,7 +56,7 @@ Each task includes an inline ✅ button with callback_data format: `done:<listId
 ## Data Sources
 
 - **Google Tasks**: Fetched via `gog tasks list` command for configured lists
-- **Account**: simongschnell@gmail.com
+- **Account**: you@example.com
 - **Lists**:
   - MTQ2ODk1NzM4MTIyMzUwMzk1MzU6MDow (Meine Aufgaben)
   - TFNGTEN2aUZ3VHI0dVhUaw (WORK)

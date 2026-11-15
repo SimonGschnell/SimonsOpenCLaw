@@ -4,7 +4,7 @@ set -euo pipefail
 # List IDs
 PERSONAL_LIST_ID="MTQ2ODk1NzM4MTIyMzUwMzk1MzU6MDow"
 WORK_LIST_ID="TFNGTEN2aUZ3VHI0dVhUaw"
-ACCOUNT="simongschnell@gmail.com"
+ACCOUNT="${GOG_ACCOUNT:-you@example.com}"
 
 # Function to fetch and format tasks from a list
 fetch_tasks() {
